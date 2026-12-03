@@ -96,3 +96,11 @@ Replace `your_dataset.npy` with the corresponding dataset filename.
 If you use these datasets in your research, please cite this repository and the corresponding paper.
 
 Detailed citation information will be provided upon publication.
+
+## 8. License
+
+The LoRa-OSD and Zigbee-OSD datasets are licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0) License.
+
+Users are free to share and adapt the datasets, provided that appropriate credit is given to the original authors.
+
+For more details, please refer to the [LICENSE](./LICENSE) file.
